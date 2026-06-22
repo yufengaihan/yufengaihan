@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Yufeng Han 👋
 
-<!--
-**yufengaihan/yufengaihan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computational Engineering Student at UT Austin
 
-Here are some ideas to get you started:
+💻 Software Engineering Intern at IDX Exchange
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently Learning
+- Node.js
+- Express
+- MySQL
+- React
+
+## Skills
+- Java
+- JavaScript
+- SQL
+- Git
+- Docker
+
+## Contact
+- LinkedIn: https://linkedin.com/in/yufeng-han
+- email: han6148151191@outlook.com
